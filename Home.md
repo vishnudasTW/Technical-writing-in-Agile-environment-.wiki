@@ -1,5 +1,8 @@
 # Technical writing in Agile environment 
 
+![image](https://user-images.githubusercontent.com/92569350/179504606-8b5f5b48-f3cf-4b7c-aba4-99a677834310.png)
+
+
 Tech writers can effectively implement Agile methodology to develop various technical documents in software industry. 
 Key points in Agile Technical Writing:
 
