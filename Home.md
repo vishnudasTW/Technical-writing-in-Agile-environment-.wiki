@@ -20,10 +20,10 @@ The organization as well as the team members, who all are part of the Agile meth
 
 Before starting a documentation project, find out the following details:
 
-* 	Document type
-* 	Target audience 
-* 	Key points and topics to be covered
-*       Document style 
+* Document type
+* Target audience 
+* Key points and topics to be covered
+* Document style 
 
 * Also, work on to find the phases of documentation and follow the DDLC as per the project plan. 
 * Emphasis on requirements of the target audience or user’s demands 
