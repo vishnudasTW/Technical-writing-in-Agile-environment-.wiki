@@ -3,10 +3,10 @@
 Tech writers can effectively implement Agile methodology to develop various technical documents in software industry. 
 Key points in Agile Technical Writing:
 
-* * * Technical documents are prepared in small pieces and published with the software application at the end of each iteration. This mostly refers to the internal documentation rather than the end user documentation.  
-* * * 	Technical writers have more transparency of the project. They can look into the developer’s or engineer’s progress and helps to develop documentation faster. 
-* * *	Small team (Both engineering and technical writing) can be utilized to manage Agile projects. Due to this, all members are highly involved and motivated to produce their best. 
-* * * 	More responsibilities are offered most of the time. This leads to technical writers to function as first testers of the software and much more. 
+* Technical documents are prepared in small pieces and published with the software application at the end of each iteration. This mostly refers to the internal documentation rather than the end user documentation.  
+* Technical writers have more transparency of the project. They can look into the developer’s or engineer’s progress and helps to develop documentation faster. 
+* Small team (Both engineering and technical writing) can be utilized to manage Agile projects. Due to this, all members are highly involved and motivated to produce their best. 
+* More responsibilities are offered most of the time. This leads to technical writers to function as first testers of the software and much more. 
 
 ## How Agile environment benefits?
 
@@ -20,10 +20,10 @@ The organization as well as the team members, who all are part of the Agile meth
 
 Before starting a documentation project, find out the following details:
 
-* •	Document type
-* •	Target audience 
-* •	Key points and topics to be covered
-* •	Document style 
+* 	Document type
+* 	Target audience 
+* 	Key points and topics to be covered
+*       Document style 
 
 * Also, work on to find the phases of documentation and follow the DDLC as per the project plan. 
 * Emphasis on requirements of the target audience or user’s demands 
