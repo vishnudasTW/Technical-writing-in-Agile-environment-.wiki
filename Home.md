@@ -4,7 +4,8 @@
 
 
 Tech writers can effectively implement Agile methodology to develop various technical documents in software industry. 
-Key points in Agile Technical Writing:
+
+**Key points in Agile Technical Writing:**
 
 * Technical documents are prepared in small pieces and published with the software application at the end of each iteration. This mostly refers to the internal documentation rather than the end user documentation.  
 * Technical writers have more transparency of the project. They can look into the developer’s or engineer’s progress and helps to develop documentation faster. 
